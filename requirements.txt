@@ -1,0 +1,7 @@
+tkinter 
+re
+PIL
+pix2tex
+sympy
+numpy
+matplotlib
